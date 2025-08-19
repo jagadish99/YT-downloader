@@ -1,0 +1,6 @@
+# .gitignore
+venv/
+.DS_Store
+downloads/*
+!downloads/.gitkeep
+
